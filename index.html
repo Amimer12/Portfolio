@@ -3,495 +3,444 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amimer Abderrahmane — Big Data & MLOps</title>
+    <title>Amimer Abderrahmane — Data Science, MLOps & Data Analysis</title>
+    <meta id="metaDesc" name="description" content="M.Sc. Big Data Analytics graduate. Machine learning, data analysis, data engineering and MLOps.">
     <link rel="icon" href="assets/machine-learning.png" type="image/png">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="bg-animation"></div>
     <div class="grid-overlay"></div>
 
+    <!-- Language switch -->
+    <div class="lang-switch" role="group" aria-label="Language / Langue">
+        <button type="button" data-lang="en" class="active" aria-pressed="true">EN</button>
+        <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
+
+    <!-- Desktop side nav -->
     <header>
         <nav>
-            <ul id="nav-buttons">
-                <li><button data-target="resume" class="navbutton"><i class="fas fa-user icon"></i><span>About</span></button></li>
-                <li><button data-target="interet" class="navbutton"><i class="fas fa-layer-group icon"></i><span>Focus</span></button></li>
-                <li><button data-target="experience" class="navbutton"><i class="fas fa-briefcase icon"></i><span>Projects</span></button></li>
-                <li><button data-target="formation" class="navbutton"><i class="fas fa-graduation-cap icon"></i><span>Education</span></button></li>
-                <li><button data-target="competence" class="navbutton"><i class="fas fa-cogs icon"></i><span>Skills</span></button></li>
-                <li><button data-target="langues" class="navbutton"><i class="fas fa-globe icon"></i><span>Languages</span></button></li>
+            <ul>
+                <li><button data-target="resume" class="navbutton"><i class="fas fa-user icon"></i><span data-i18n="nav.about">About</span></button></li>
+                <li><button data-target="interet" class="navbutton"><i class="fas fa-layer-group icon"></i><span data-i18n="nav.domains">Domains</span></button></li>
+                <li><button data-target="experience" class="navbutton"><i class="fas fa-briefcase icon"></i><span data-i18n="nav.projects">Projects</span></button></li>
+                <li><button data-target="competence" class="navbutton"><i class="fas fa-cogs icon"></i><span data-i18n="nav.skills">Skills</span></button></li>
+                <li><button data-target="formation" class="navbutton"><i class="fas fa-graduation-cap icon"></i><span data-i18n="nav.edu">Education</span></button></li>
             </ul>
         </nav>
     </header>
 
+    <!-- Mobile bottom nav -->
+    <nav class="mobile-nav" aria-label="Sections">
+        <button data-target="resume" class="navbutton"><i class="fas fa-user"></i><span data-i18n="nav.about">About</span></button>
+        <button data-target="interet" class="navbutton"><i class="fas fa-layer-group"></i><span data-i18n="nav.domains">Domains</span></button>
+        <button data-target="experience" class="navbutton"><i class="fas fa-briefcase"></i><span data-i18n="nav.projects">Projects</span></button>
+        <button data-target="competence" class="navbutton"><i class="fas fa-cogs"></i><span data-i18n="nav.skills">Skills</span></button>
+        <button data-target="formation" class="navbutton"><i class="fas fa-graduation-cap"></i><span data-i18n="nav.edu">Education</span></button>
+    </nav>
+
     <main>
+        <!-- ============ HERO ============ -->
         <section id="welcome" class="section">
             <div class="welcome-container">
-                <div class="hero-eyebrow">Algiers, DZ — Available for opportunities</div>
-                <h1 class="hero-text">Amimer<br>Abderrahmane<span class="accent">.</span></h1>
-                <h2 class="subtitle">Big Data Analytics · MLOps · Backend Engineering</h2>
-                <p class="description">I like figuring out how raw data turns into something people can actually trust and act on — that's what pulled me toward big data and ML in the first place.</p>
-                <p class="description">Still early in my career and genuinely excited about it: always picking up new tools, new ideas, and looking for a team where I can keep learning while contributing from day one.</p>
+                <div class="hero-eyebrow" data-i18n="hero.eyebrow">Algiers, DZ · Available immediately · Open to remote</div>
+                <h1 class="hero-text">Amimer<br>Abderrahmane</h1>
+                <h2 class="subtitle"><span class="prompt">&gt;</span> <span id="typed">Data Scientist</span><span class="caret"></span></h2>
+                <p class="description" data-i18n="hero.desc">M.Sc. in Big Data Analytics (USTHB, with honors). I build data pipelines, ML models, and the apps that put them to work.</p>
 
-                <div class="activity-strip">
-                    <div class="activity-label">// live commit activity — github.com/amimer12</div>
-                    <img
-                        src="https://ghchart.rshah.org/d9a441/Amimer12"
-                        alt="Amimer12's GitHub contribution graph"
-                        class="heatmap-img"
-                        loading="lazy"
-                    >
+                <div class="domain-chips">
+                    <a href="#interet" class="domain-chip" data-i18n="d.ml">Machine Learning</a>
+                    <a href="#interet" class="domain-chip" data-i18n="d.da">Data Analysis & BI</a>
+                    <a href="#interet" class="domain-chip" data-i18n="d.ds">Data Science</a>
+                    <a href="#interet" class="domain-chip" data-i18n="d.de">Data Engineering</a>
+                    <a href="#interet" class="domain-chip" data-i18n="d.mlops">MLOps</a>
                 </div>
 
-                <div class="cta-section">
-                    <a href="#resume" class="cta-button">
-                        <span>cd ./about-me</span>
-                        <i class="fas fa-arrow-down"></i>
-                    </a>
+                <div class="cta-row">
+                    <a href="#experience" class="cta-button" data-i18n="hero.cta">See my projects</a>
+                    <a href="assets/Amimer_Abderrahmane_CV_EN.pdf" download class="cta-button ghost cv-link"><i class="fas fa-download"></i> <span data-i18n="cv.download">Download CV</span></a>
+                    <a href="https://www.linkedin.com/in/amimer-abderrahmane-9bb196383/" target="_blank" rel="noopener" class="cta-button ghost"><i class="fab fa-linkedin"></i> LinkedIn</a>
+                </div>
+
+                <div class="stats-strip">
+                    <div class="stat"><strong data-count="2">2</strong><span data-i18n="stat.intern">industry internships<br>banking &amp; energy</span></div>
+                    <div class="stat"><strong data-count="5">5</strong><span data-i18n="stat.proj">featured projects<br>internship, freelance, academic</span></div>
+                    <div class="stat"><strong data-count="7">7</strong><span data-i18n="stat.cert">certifications<br>IBM, NVIDIA, Anthropic</span></div>
+                    <div class="stat"><strong data-i18n="stat.honors">Honors</strong><span data-i18n="stat.msc">M.Sc. Big Data Analytics</span></div>
                 </div>
             </div>
         </section>
 
+        <!-- ============ ABOUT ============ -->
         <section id="resume" class="section">
-            <h1 class="sectionTitle">About <span class="tag">// 01</span></h1>
+            <h1 class="sectionTitle reveal" data-i18n="about.title">About me</h1>
             <div class="resumeContainer">
-                <div class="photoContainer">
-                    <img src="assets/photo_cv.jpg" alt="Amimer Abderrahmane Photo" class="profilePhoto">
+                <div class="photoContainer reveal">
+                    <img src="assets/photo_cv.jpg" alt="Amimer Abderrahmane" class="profilePhoto">
                 </div>
-                <div class="resumeInfo">
+                <div class="resumeInfo reveal">
                     <h2 class="name">Amimer Abderrahmane Mohamed</h2>
-                    <h3 class="aboutTitle">Big Data Analytics, freshly graduated</h3>
-                    <p class="aboutText">
-                        I recently graduated with a <span class="hl">Master's in Big Data Analytics</span> from Houari Boumediene University of Science and Technology, and I'm now looking for my first real-world role in data and ML engineering.
-                        Before that, I spent time as a <span class="hl-cyan">backend and mobile developer</span>, building Django and Flutter applications for real clients — which is where I picked up the engineering habits I now bring to data work: thinking about reliability, deployment, and how a system behaves once it leaves the notebook.
-                        My recent projects lean into <span class="hl">MLOps</span>, <span class="hl">real-time streaming pipelines</span>, and <span class="hl-cyan">geospatial data engineering</span>, and that's the direction I want to keep building in.
-                    </p>
+                    <p class="aboutText" data-i18n="about.p1">I hold a <span class="hl">Master's in Big Data Analytics</span> and started out as a freelance <span class="hl-cyan">web and mobile developer</span> (Django, Flutter). That background shapes how I do data work: I care about what happens after the notebook, in deployment and in front of real users.</p>
+                    <p class="aboutText" data-i18n="about.p2">I'm looking for a role as <span class="hl">Data Scientist</span>, <span class="hl">MLOps Engineer</span> or <span class="hl">Data Analyst</span> .</p>
                     <div class="status-row">
-                        <div class="status-pill"><span class="dot"></span> M.Sc. Big Data Analytics</div>
-                        <div class="status-pill"><span class="dot"></span> Ex-backend & mobile dev</div>
-                        <div class="status-pill"><span class="dot"></span> Seeking first role</div>
+                        <div class="status-pill"><span class="dot"></span> <span data-i18n="about.avail">Available immediately</span></div>
+                        <div class="status-pill"><span class="dot"></span> <span data-i18n="about.loc">Algiers · remote OK</span></div>
+                        <div class="status-pill"><span class="dot"></span> AR · EN · FR</div>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!-- ============ DOMAINS ============ -->
         <section id="interet" class="section">
-            <h1 class="sectionTitle">Focus areas <span class="tag">// 02</span></h1>
-            <p class="sectionIntro">What I'm learning, building with, and going deep on right now.</p>
-            <div class="interests">
+            <h1 class="sectionTitle reveal" data-i18n="dom.title">What I work on</h1>
+            <p class="sectionIntro reveal" data-i18n="dom.intro">Six areas, each backed by a project below.</p>
 
-                <div class="interestCard learning" onclick="toggleInterest(this)">
-                    <div class="interestIconRow">
-                        <i class="fa-solid fa-shield"></i>
-                        <span class="interest-eyebrow learning-tag"><i class="fas fa-seedling"></i> Currently learning</span>
-                    </div>
-                    <h3>Cybersecurity</h3>
-                    <p class="interestText">New to this one, and enjoying the climb. Working through offensive security fundamentals — binary exploitation, web vulnerabilities, system internals — to understand how the infrastructure I build can fail and be attacked.</p>
-                    <div class="platform-tags">
-                        <span class="platform-tag">pwn.college</span>
-                        <span class="platform-tag">TryHackMe</span>
-                    </div>
-                </div>
+            <div class="domains">
+                <article class="domain-card primary reveal">
+                    <i class="fas fa-brain"></i>
+                    <h3 data-i18n="d.ml">Machine Learning</h3>
+                    <p data-i18n="ml.desc">Predictive models on tabular data, using ensembles and gradient boosting, with careful evaluation.</p>
+                    <div class="mini-tags"><span>LightGBM</span><span>XGBoost</span><span>Scikit-learn</span><span>TensorFlow</span></div>
+                </article>
 
-                <div class="interestCard featured" onclick="toggleInterest(this)">
-                    <div class="interestIconRow">
-                        <i class="fas fa-earth-africa"></i>
-                        <span class="interest-eyebrow">Specialization</span>
-                    </div>
-                    <h3>Geospatial Databases</h3>
-                    <p class="interestText">Spatial indexing, GeoJSON, and querying location-aware datasets in MongoDB and PostGIS-style systems. I find the intersection of GIS and NoSQL especially interesting for urban and infrastructure data — see the waste collection analysis project below.</p>
-                </div>
+                <article class="domain-card primary reveal">
+                    <i class="fas fa-chart-pie"></i>
+                    <h3 data-i18n="d.da">Data Analysis & BI</h3>
+                    <p data-i18n="da.desc">Exploratory analysis, feature engineering and dashboards that both technical and business teams can read.</p>
+                    <div class="mini-tags"><span>SQL</span><span>Power BI</span><span>Pandas</span><span>React Charts</span></div>
+                </article>
 
-                <div class="interestCard" onclick="toggleInterest(this)">
-                    <div class="interestIconRow"><i class="fas fa-diagram-project"></i></div>
-                    <h3>MLOps</h3>
-                    <p class="interestText">Model versioning, automated retraining, and the gap between a model that scores well offline and one that's safe to ship. MLflow and CI/CD for ML pipelines.</p>
-                </div>
+                <article class="domain-card primary reveal">
+                    <i class="fas fa-flask"></i>
+                    <h3 data-i18n="d.ds">Data Science</h3>
+                    <p data-i18n="ds.desc">From a business question to explored data, a trained model and results people can act on.</p>
+                    <div class="mini-tags"><span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Scikit-learn</span></div>
+                </article>
 
-                <div class="interestCard" onclick="toggleInterest(this)">
-                    <div class="interestIconRow">
-                        <i class="fa-solid fa-network-wired"></i>
-                        </div>
-                    <h3>Data Mining</h3>
-                    <p class="interestText">Finding structure in messy, large-scale datasets — pattern extraction and feature engineering that actually moves a downstream model.</p>
-                </div>
+                <article class="domain-card reveal">
+                    <i class="fas fa-database"></i>
+                    <h3 data-i18n="d.de">Data Engineering</h3>
+                    <p data-i18n="de.desc">SQL and NoSQL design, data warehouses, batch and real-time pipelines.</p>
+                    <div class="mini-tags"><span>Kafka</span><span>Talend</span><span>PostgreSQL</span><span>MongoDB</span><span>Cassandra</span></div>
+                </article>
 
-                <div class="interestCard" onclick="toggleInterest(this)">
-                    <div class="interestIconRow"><i class="fas fa-brain"></i></div>
-                    <h3>Machine Learning</h3>
-                    <p class="interestText">Gradient-boosted trees and classical ML for tabular, real-world data — where most production fraud and forecasting problems actually live.</p>
-                </div>
+                <article class="domain-card reveal">
+                    <i class="fas fa-diagram-project"></i>
+                    <h3 data-i18n="d.mlops">MLOps</h3>
+                    <p data-i18n="mlops.desc">Automated training, testing, versioning and deployment, from prototype to served API.</p>
+                    <div class="mini-tags"><span>MLflow</span><span>FastAPI</span><span>Docker</span><span>Kubernetes</span></div>
+                </article>
 
-                <div class="interestCard" onclick="toggleInterest(this)">
-                    <div class="interestIconRow"><i class="fas fa-server"></i></div>
-                    <h3>Data Engineering</h3>
-                    <p class="interestText">ETL pipelines, streaming ingestion, and the unglamorous plumbing that makes everything downstream possible.</p>
-                </div>
+                <article class="domain-card reveal">
+                    <i class="fas fa-robot"></i>
+                    <h3 data-i18n="d.genai">Generative AI</h3>
+                    <p data-i18n="genai.desc">Prompt engineering and LLM integration inside applications.</p>
+                    <div class="mini-tags"><span>Prompt Engineering</span><span>LLM Integration</span></div>
+                </article>
+            </div>
 
+            <div class="also reveal">
+                <span class="also-label" data-i18n="also.label">Also</span>
+                <span class="also-item"><i class="fas fa-code"></i> <span data-i18n="also.backend">Backend, web &amp; mobile</span></span>
+                <span class="also-item"><i class="fas fa-cloud"></i> <span data-i18n="also.cloud">Cloud fundamentals</span></span>
+                <span class="also-item"><i class="fas fa-earth-africa"></i> <span data-i18n="also.geo">Geospatial databases</span></span>
+                <span class="also-item"><i class="fas fa-shield"></i> <span data-i18n="also.cyber">Cybersecurity <em>(learning)</em></span></span>
             </div>
         </section>
 
+        <!-- ============ PROJECTS ============ -->
         <section id="experience" class="section">
-            <h1 class="sectionTitle">Projects <span class="tag">// 03</span></h1>
-            <p class="lead">A selection of what I've built — from production-style MLOps platforms to streaming pipelines and geospatial analysis.</p>
+            <h1 class="sectionTitle reveal" data-i18n="proj.title">Projects</h1>
+            <p class="sectionIntro reveal" data-i18n="proj.intro">Two internships, one freelance product, two academic data projects.</p>
+
+            <div class="filters reveal" role="tablist" aria-label="Filter projects">
+                <button class="filter active" data-filter="all" data-i18n="f.all">All</button>
+                <button class="filter" data-filter="ml" data-i18n="f.ml">ML & MLOps</button>
+                <button class="filter" data-filter="data" data-i18n="f.data">Data engineering</button>
+                <button class="filter" data-filter="analytics" data-i18n="f.an">Analytics & BI</button>
+                <button class="filter" data-filter="app" data-i18n="f.app">Web & mobile</button>
+            </div>
 
             <div class="projects">
 
-                <!-- Project 1: MLOps flagship -->
-                <div class="project flagship">
+                <!-- Bank Al Salam -->
+                <div class="project flagship" data-cat="ml analytics app">
                     <div class="project-header">
                         <div class="project-meta-left">
                             <div class="project-tags">
+                                <span class="project-tag type-internship" data-i18n="tag.intern">Internship</span>
                                 <span class="project-tag type-mlops">MLOps</span>
-                                <span class="project-tag type-internship">+ Internship</span>
                             </div>
-                            <div class="societeName">Bank Al Salam — Internship Project</div>
-                            <div class="projectTitle">End-to-End MLOps Platform for Bank Budget Prediction</div>
+                            <div class="societeName">Bank Al Salam</div>
+                            <div class="projectTitle" data-i18n="p1.title">End-to-end MLOps platform for bank budget prediction</div>
+                            <p class="project-summary" data-i18n="p1.sum">Full ML lifecycle, from raw banking data to monitored models in production.</p>
                         </div>
                         <div class="company-logo-slot">
                             <img src="assets/bank-al-salam-logo.png" alt="Bank Al Salam logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-building-columns\'></i>'">
                         </div>
                     </div>
-                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> View details</button>
+                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> <span class="vd-label">View details</span></button>
                     <div class="projectDetails">
-                        <div class="detail-block">
-                            <p>My biggest project to date, built during an internship with Bank Al Salam. It's a complete MLOps platform for budget prediction, covering the full lifecycle from raw data to a model running in production — not a notebook, an actual deployed system with a user interface on top.</p>
-                            <p>The platform lets a non-technical user upload raw financial data, which is automatically validated and pushed through an ETL pipeline. From there, model training kicks off automatically, results get evaluated against tracked baselines, and approved models move into production — all visualized through interactive dashboards built for both technical and business users to monitor performance over time.</p>
+                        <ul>
+                            <li data-i18n="p1.b1"><strong>Automated ETL</strong> that ingests and prepares raw banking data on a schedule.</li>
+                            <li data-i18n="p1.b2"><strong>Automated retraining and model selection:</strong> periodic retraining, test-set evaluation, and a comparison between versions before one is promoted to production.</li>
+                            <li data-i18n="p1.b3"><strong>Two ML use cases:</strong> budget forecasting (regression) and classification of anomalous clients (unpaid, regularized).</li>
+                            <li data-i18n="p1.b4"><strong>Experiment tracking</strong> with MLflow: metrics, artifacts, run comparison.</li>
+                            <li data-i18n="p1.b5"><strong>Deployment:</strong> FastAPI serving, Docker, Kubernetes, and Nginx as the front proxy.</li>
+                            <li data-i18n="p1.b6"><strong>BI dashboard in React:</strong> business users run their own queries, diagnose financial data, and watch live predictions.</li>
+                        </ul>
+                        <p class="result"><i class="fas fa-circle-check"></i> <span data-i18n="p1.res">Validated against the bank's budget prediction process, with anomaly prediction and decision support. Built in Extreme Programming cycles with regular reviews with the team.</span></p>
+                        <div class="tech-pills">
+                            <span class="tech-pill">LightGBM</span><span class="tech-pill">MLflow</span><span class="tech-pill">FastAPI</span><span class="tech-pill">React</span><span class="tech-pill">Docker</span><span class="tech-pill">Nginx</span><span class="tech-pill">Kubernetes</span>
                         </div>
-                        <div class="detail-block">
-                            <span class="detail-label">What it does</span>
-                            <ul>
-                                <li>Interactive dashboards for visualizing model performance, predictions, and data drift</li>
-                                <li>Raw data ingestion interface with automated ETL processing</li>
-                                <li>Automated model training and evaluation, fully tracked and reproducible</li>
-                                <li>Production deployment pipeline — from trained model to served endpoint</li>
-                                <li>LightGBM as the core forecasting model, chosen for speed and tabular performance</li>
-                                <li>Experiment tracking and model registry with MLflow</li>
-                                <li>FastAPI backend serving predictions and orchestrating the pipeline</li>
-                                <li>React frontend for the dashboards and data entry interface</li>
-                                <li>Containerized with Docker, orchestrated with Kubernetes for scalable deployment</li>
-                            </ul>
-                        </div>
-                        <div class="detail-block">
-                            <span class="detail-label">Stack</span>
-                            <div class="tech-pills">
-                                <span class="tech-pill">LightGBM</span>
-                                <span class="tech-pill">MLflow</span>
-                                <span class="tech-pill">FastAPI</span>
-                                <span class="tech-pill">React</span>
-                                <span class="tech-pill">Docker</span>
-                                <span class="tech-pill">Kubernetes</span>
-                                <span class="tech-pill">Python</span>
-                            </div>
-                        </div>
-                        <a href="https://github.com/Amimer12/MLOps-bank-budget-prediction" target="_blank" class="repo-link"><i class="fab fa-github"></i> View repository</a>
+                        <a href="https://github.com/Amimer12/MLOps-bank-budget-prediction" target="_blank" rel="noopener" class="repo-link"><i class="fab fa-github"></i> <span data-i18n="repo.view">View repository</span></a>
                     </div>
                 </div>
 
-                <!-- Project 2: Sonelgaz internship -->
-                <div class="project flagship">
+                <!-- Sonelgaz -->
+                <div class="project flagship" data-cat="app">
                     <div class="project-header">
                         <div class="project-meta-left">
                             <div class="project-tags">
-                                <span class="project-tag type-internship">+ Internship</span>
+                                <span class="project-tag type-internship" data-i18n="tag.intern">Internship</span>
+                                <span class="project-tag" data-i18n="tag.webmobile">Web &amp; mobile</span>
                             </div>
-                            <div class="societeName">SPA Sonelgaz-Engineering — Internship Project</div>
-                            <div class="projectTitle">Project Management & Decision Support Platform</div>
+                            <div class="societeName">SPA Sonelgaz-Engineering</div>
+                            <div class="projectTitle" data-i18n="p2.title">Project management and decision-support platform</div>
+                            <p class="project-summary" data-i18n="p2.sum">A web app for project managers and a Flutter app for field teams, synced in real time.</p>
                         </div>
                         <div class="company-logo-slot">
                             <img src="assets/sonelgaz-logo.png" alt="Sonelgaz logo" onerror="this.style.display='none'; this.parentElement.innerHTML='<i class=\'fas fa-bolt\'></i>'">
                         </div>
                     </div>
-                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> View details</button>
+                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> <span class="vd-label">View details</span></button>
                     <div class="projectDetails">
-                        <div class="detail-block">
-                            <p>Built during my internship with SPA Sonelgaz-Engineering's web development department: a full project management and decision-support system used to track projects, tasks, and resources across teams, with a mobile companion app for field employees.</p>
+                        <ul>
+                            <li data-i18n="p2.b1"><strong>Web app (project managers):</strong> project progress, tasks organised in flexible hierarchies, automatic overall progress, role-based access.</li>
+                            <li data-i18n="p2.b2"><strong>Mobile app (field teams, Flutter):</strong> employees see their assigned tasks and file an end-of-task report, synced live with the web platform.</li>
+                        </ul>
+                        <p class="result"><i class="fas fa-circle-check"></i> <span data-i18n="p2.res">Adopted by the teams for daily project tracking. Built in Extreme Programming cycles, after studying how field teams and managers actually work.</span></p>
+                        <div class="tech-pills">
+                            <span class="tech-pill">Django</span><span class="tech-pill">Flutter</span><span class="tech-pill">React</span><span class="tech-pill">REST API</span>
                         </div>
-                        <div class="detail-block">
-                            <span class="detail-label">What it does</span>
-                            <ul>
-                                <li>Manages projects, tasks, human and material resources, employees, incidents, and notifications</li>
-                                <li>Role-based authentication so each employee or project manager sees features specific to their role</li>
-                                <li>Automatic task and project progress calculation</li>
-                                <li>A dashboard surfacing the live state of every project, task, and overall progress</li>
-                                <li>A mobile app letting employees access information and send updates from the field</li>
-                            </ul>
-                        </div>
-                        <div class="detail-block">
-                            <span class="detail-label">Stack</span>
-                            <div class="tech-pills">
-                                <span class="tech-pill">Django</span>
-                                <span class="tech-pill">Flutter</span>
-                                <span class="tech-pill">REST API</span>
-                            </div>
-                        </div>
-                        <span class="repo-link private"><i class="fas fa-lock"></i> Private repository</span>
+                        <span class="repo-link private"><i class="fas fa-lock"></i> <span data-i18n="repo.private">Private repository</span></span>
                     </div>
                 </div>
 
-                <!-- Project 3: Kafka streaming pipeline -->
-                <div class="project">
+                <!-- Freelance PhoneStore -->
+                <div class="project" data-cat="analytics app">
                     <div class="project-header">
                         <div class="project-meta-left">
                             <div class="project-tags">
-                                <span class="project-tag">Streaming</span>
-                                <span class="project-tag">Big Data</span>
+                                <span class="project-tag type-freelance" data-i18n="tag.freelance">Freelance</span>
+                                <span class="project-tag" data-i18n="tag.analytics">Analytics</span>
                             </div>
-                            <div class="societeName">Personal / Academic Project</div>
-                            <div class="projectTitle">Real-Time Taxi Data Pipeline — Kafka, MongoDB & Cassandra</div>
+                            <div class="societeName" data-i18n="p3.soc">Phone &amp; perfume shop</div>
+                            <div class="projectTitle" data-i18n="p3.title">Sales management and analytics app</div>
+                            <p class="project-summary" data-i18n="p3.sum">Flutter admin app on Supabase, with the analytics done in SQL.</p>
+                        </div>
+                        <div class="company-logo-slot"><i class="fas fa-store"></i></div>
+                    </div>
+                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> <span class="vd-label">View details</span></button>
+                    <div class="projectDetails">
+                        <ul>
+                            <li data-i18n="p3.b1"><strong>Three tabs:</strong> Products, Sales, and Analytics.</li>
+                            <li data-i18n="p3.b2"><strong>Flexible catalog:</strong> a self-referencing product-type tree replaces separate type columns, so one table handles any depth (Electronics &gt; Cables &gt; Type-C).</li>
+                            <li data-i18n="p3.b3"><strong>Consistency in the database:</strong> triggers update sale totals and decrement stock automatically.</li>
+                            <li data-i18n="p3.b4"><strong>Analytics in SQL:</strong> materialized views and RPC functions compute KPIs, daily and cumulative revenue, product rankings by quantity and margin, and revenue by category.</li>
+                            <li data-i18n="p3.b5"><strong>Security:</strong> role-based access with Row Level Security. Prices are snapshotted at sale time, so history stays accurate.</li>
+                            <li data-i18n="p3.b6">Charts in the app (revenue line, top products, category pie) plus a Power BI dashboard.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span class="tech-pill">Flutter</span><span class="tech-pill">PostgreSQL</span><span class="tech-pill">Supabase</span><span class="tech-pill">SQL views &amp; RPC</span><span class="tech-pill">RLS</span><span class="tech-pill">Power BI</span>
+                        </div>
+                        <a href="https://github.com/Amimer12/PhoneStore_App" target="_blank" rel="noopener" class="repo-link"><i class="fab fa-github"></i> <span data-i18n="repo.view">View repository</span></a>
+                    </div>
+                </div>
+
+                <!-- Kafka -->
+                <div class="project" data-cat="data">
+                    <div class="project-header">
+                        <div class="project-meta-left">
+                            <div class="project-tags">
+                                <span class="project-tag" data-i18n="tag.academic">Academic</span>
+                                <span class="project-tag" data-i18n="tag.streaming">Streaming</span>
+                            </div>
+                            <div class="societeName">Big Data</div>
+                            <div class="projectTitle" data-i18n="p4.title">Real-time taxi pipeline: Kafka, MongoDB &amp; Cassandra</div>
+                            <p class="project-summary" data-i18n="p4.sum">One NYC taxi stream, two distributed NoSQL databases, compared head to head.</p>
                         </div>
                         <div class="company-logo-slot"><i class="fas fa-stream"></i></div>
                     </div>
-                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> View details</button>
+                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> <span class="vd-label">View details</span></button>
                     <div class="projectDetails">
-                        <div class="detail-block">
-                            <p>A real-time Big Data pipeline that streams and processes data from New York City's taxi service. The goal was twofold: build a working streaming architecture with Kafka, and directly compare two distributed NoSQL databases — MongoDB and Cassandra — as consumers of the same stream.</p>
+                        <ul>
+                            <li data-i18n="p4.b1">Kafka brokers with a producer replaying NYC taxi trips.</li>
+                            <li data-i18n="p4.b2">Two parallel consumers write to a sharded MongoDB cluster and to Cassandra, to compare throughput and query behavior.</li>
+                            <li data-i18n="p4.b3">Fully containerized with Docker Compose, plus a small web app to inspect the data.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span class="tech-pill">Kafka</span><span class="tech-pill">MongoDB</span><span class="tech-pill">Cassandra</span><span class="tech-pill">Docker Compose</span><span class="tech-pill">Python</span>
                         </div>
-                        <div class="detail-block">
-                            <span class="detail-label">What it does</span>
-                            <ul>
-                                <li>Kafka brokers handle the streaming layer, with a dedicated producer replaying NYC taxi trip data</li>
-                                <li>Two parallel consumers write the same stream into MongoDB (sharded cluster) and Cassandra (multiple replication factors), so throughput and query behavior can be compared directly</li>
-                                <li>Fully containerized with Docker Compose, with separate compose stacks for brokers, Mongo shards, and Cassandra nodes</li>
-                                <li>Includes a web app layer for inspecting and visualizing the ingested data</li>
-                            </ul>
-                        </div>
-                        <div class="detail-block">
-                            <span class="detail-label">Stack</span>
-                            <div class="tech-pills">
-                                <span class="tech-pill">Kafka</span>
-                                <span class="tech-pill">MongoDB</span>
-                                <span class="tech-pill">Cassandra</span>
-                                <span class="tech-pill">Docker Compose</span>
-                                <span class="tech-pill">Python</span>
-                            </div>
-                        </div>
-                        <a href="https://github.com/943mohamedzouaoui2131tg/kafka-pipeline-streaming" target="_blank" class="repo-link"><i class="fab fa-github"></i> View repository</a>
+                        <a href="https://github.com/943mohamedzouaoui2131tg/kafka-pipeline-streaming" target="_blank" rel="noopener" class="repo-link"><i class="fab fa-github"></i> <span data-i18n="repo.view">View repository</span></a>
                     </div>
                 </div>
 
-                <!-- Project 4: Geospatial waste collection -->
-                <div class="project">
+                <!-- Geo -->
+                <div class="project" data-cat="data">
                     <div class="project-header">
                         <div class="project-meta-left">
                             <div class="project-tags">
-                                <span class="project-tag type-geo">Geospatial</span>
+                                <span class="project-tag" data-i18n="tag.academic">Academic</span>
+                                <span class="project-tag type-geo" data-i18n="tag.geo">Geospatial</span>
                             </div>
-                            <div class="societeName">Academic Project — GIS</div>
-                            <div class="projectTitle">Waste Collection Points Analysis — MongoDB & ArcGIS</div>
+                            <div class="societeName" data-i18n="p5.soc">GIS</div>
+                            <div class="projectTitle" data-i18n="p5.title">Waste collection points analysis: MongoDB &amp; ArcGIS</div>
+                            <p class="project-summary" data-i18n="p5.sum">Geospatial queries on real urban shapefiles to find underserved zones.</p>
                         </div>
                         <div class="company-logo-slot"><i class="fas fa-map-location-dot"></i></div>
                     </div>
-                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> View details</button>
+                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> <span class="vd-label">View details</span></button>
                     <div class="projectDetails">
-                        <div class="detail-block">
-                            <p>A geospatial data engineering project analyzing the spatial distribution of urban waste collection points. Shapefiles from real-world urban routing and zone boundaries are converted into JSON and loaded into MongoDB, enabling geospatial queries that identify underserved zones based on collection point density.</p>
+                        <ul>
+                            <li data-i18n="p5.b1">Shapefiles converted to JSON and loaded into MongoDB for geospatial querying.</li>
+                            <li data-i18n="p5.b2">Collection-point density per zone highlights underserved areas.</li>
+                            <li data-i18n="p5.b3">Express API seeded from real GIS data, with a Leaflet map on a Vite frontend.</li>
+                        </ul>
+                        <div class="tech-pills">
+                            <span class="tech-pill">MongoDB</span><span class="tech-pill">Express.js</span><span class="tech-pill">ArcGIS</span><span class="tech-pill">Leaflet</span><span class="tech-pill">Vite</span>
                         </div>
-                        <div class="detail-block">
-                            <span class="detail-label">What it does</span>
-                            <ul>
-                                <li>Integrates shapefiles with MongoDB for geospatial querying over real urban zone data</li>
-                                <li>Identifies underserved areas by analyzing collection point density across zones</li>
-                                <li>Express backend API with database seeding from real GIS data</li>
-                                <li>Map-based visualization layer for exploring the results</li>
-                                <li>Vite-powered frontend for fast iteration during development</li>
-                            </ul>
-                        </div>
-                        <div class="detail-block">
-                            <span class="detail-label">Stack</span>
-                            <div class="tech-pills">
-                                <span class="tech-pill">MongoDB</span>
-                                <span class="tech-pill">Express.js</span>
-                                <span class="tech-pill">ArcGIS</span>
-                                <span class="tech-pill">Leaflet</span>
-                                <span class="tech-pill">Vite</span>
-                            </div>
-                        </div>
-                        <a href="https://github.com/ShunIV/sig-project" target="_blank" class="repo-link"><i class="fab fa-github"></i> View repository</a>
-                    </div>
-                </div>
-
-                <!-- Project 5: Stock management -->
-                <div class="project">
-                    <div class="project-header">
-                        <div class="project-meta-left">
-                            <div class="project-tags">
-                                <span class="project-tag">Backend</span>
-                            </div>
-                            <div class="societeName">M-Boutique</div>
-                            <div class="projectTitle">Stock & Account Management with Excel Integration</div>
-                        </div>
-                        <div class="company-logo-slot"><i class="fas fa-boxes-stacked"></i></div>
-                    </div>
-                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> View details</button>
-                    <div class="projectDetails">
-                        <div class="detail-block">
-                            <p>A Django-based inventory management system with a customized Jazzmin admin panel, built to handle stock, accounts, and transactions for a small retail business — with two-way sync to the Excel sheets the business already relied on.</p>
-                        </div>
-                        <div class="detail-block">
-                            <span class="detail-label">What it does</span>
-                            <ul>
-                                <li>Manages stock, accounts, and transactions through a customized admin interface</li>
-                                <li>Exports and synchronizes data with Excel sheets via Pandas and OpenPyXL</li>
-                                <li>Deployed live using Render for hosting and Neon for managed PostgreSQL</li>
-                            </ul>
-                        </div>
-                        <div class="detail-block">
-                            <span class="detail-label">Stack</span>
-                            <div class="tech-pills">
-                                <span class="tech-pill">Django</span>
-                                <span class="tech-pill">Jazzmin</span>
-                                <span class="tech-pill">PostgreSQL</span>
-                                <span class="tech-pill">Pandas</span>
-                                <span class="tech-pill">OpenPyXL</span>
-                            </div>
-                        </div>
-                        <a href="https://github.com/Amimer12/Stock-managment-web-app" target="_blank" class="repo-link"><i class="fab fa-github"></i> View repository</a>
-                    </div>
-                </div>
-
-                <!-- Project 6: Fraud detection -->
-                <div class="project">
-                    <div class="project-header">
-                        <div class="project-meta-left">
-                            <div class="project-tags">
-                                <span class="project-tag">Machine Learning</span>
-                            </div>
-                            <div class="societeName">Personal Project</div>
-                            <div class="projectTitle">Credit Card Fraud Detection — Real-Time ML</div>
-                        </div>
-                        <div class="company-logo-slot"><i class="fas fa-credit-card"></i></div>
-                    </div>
-                    <button class="voirDetailsbtn"><i class="fas fa-chevron-right"></i> View details</button>
-                    <div class="projectDetails">
-                        <div class="detail-block">
-                            <p>A real-time fraud detection system trained on Kaggle transaction data, combining multiple models into a weighted ensemble and serving predictions through a Flask web application.</p>
-                        </div>
-                        <div class="detail-block">
-                            <span class="detail-label">What it does</span>
-                            <ul>
-                                <li>Combines XGBoost and Random Forest into a weighted-probability ensemble for better recall on rare fraud cases</li>
-                                <li>Serves real-time predictions through a lightweight Flask interface</li>
-                            </ul>
-                        </div>
-                        <div class="detail-block">
-                            <span class="detail-label">Stack</span>
-                            <div class="tech-pills">
-                                <span class="tech-pill">XGBoost</span>
-                                <span class="tech-pill">Random Forest</span>
-                                <span class="tech-pill">Scikit-learn</span>
-                                <span class="tech-pill">Flask</span>
-                                <span class="tech-pill">Pandas</span>
-                            </div>
-                        </div>
-                        <a href="https://github.com/Amimer12/Credit-Card-Fraud-Detection-system" target="_blank" class="repo-link"><i class="fab fa-github"></i> View repository</a>
+                        <a href="https://github.com/ShunIV/sig-project" target="_blank" rel="noopener" class="repo-link"><i class="fab fa-github"></i> <span data-i18n="repo.view">View repository</span></a>
                     </div>
                 </div>
 
             </div>
         </section>
 
-        <section id="formation" class="section">
-            <h1 class="sectionTitle">Education <span class="tag">// 04</span></h1>
-            <ul class="formations">
-                <li><i class="fa-solid fa-graduation-cap"></i> M.Sc. Big Data Analytics — Houari Boumediene University of Science and Technology</li>
-                <li><i class="fa-solid fa-graduation-cap"></i> B.Sc. Information Systems Engineering and Software</li>
-                <li><i class="fa-solid fa-briefcase"></i> Internship — Bank Al Salam (MLOps platform)</li>
-                <li><i class="fa-solid fa-briefcase"></i> Internship — SPA Sonelgaz-Engineering (Web Development Department)</li>
-                <li><i class="fa-solid fa-shield"></i> Cybersecurity Training — Dr. Abderrazak Bachir Bouiadjra</li>
-                <li><i class="fa-solid fa-certificate"></i> Accelerating End-to-End Data Science Workflows — NVIDIA <a href="https://www.credly.com/users/amimer-abderrahmane" target="_blank" class="verify-link">Verify <i class="fas fa-arrow-up-right-from-square"></i></a></li>
-                <li><i class="fa-solid fa-certificate"></i> Building LLM Applications With Prompt Engineering — NVIDIA <a href="https://www.credly.com/users/amimer-abderrahmane" target="_blank" class="verify-link">Verify <i class="fas fa-arrow-up-right-from-square"></i></a></li>
-            </ul>
-        </section>
-
+        <!-- ============ SKILLS ============ -->
         <section id="competence" class="section">
-            <h1 class="sectionTitle">Skills <span class="tag">// 05</span></h1>
-            <div class="competenceContainer">
-                <div class="competenceList">
-                    <div class="competenceTitre">Data & ML Engineering</div>
-                    <ul>
-                        <li>MLOps & model deployment <span class="softPrcnt">(90%)</span>
-                            <div class="skillBar"><div class="skillLevel" style="width: 90%;"></div></div></li>
-                        <li>Machine learning (LightGBM, XGBoost, scikit-learn) <span class="softPrcnt">(90%)</span>
-                            <div class="skillBar"><div class="skillLevel" style="width: 90%;"></div></div></li>
-                        <li>ETL pipelines & data engineering <span class="softPrcnt">(90%)</span>
-                            <div class="skillBar"><div class="skillLevel" style="width: 90%;"></div></div></li>
-                        <li>Real-time streaming (Kafka) <span class="softPrcnt">(85%)</span>
-                            <div class="skillBar"><div class="skillLevel" style="width: 85%;"></div></div></li>
-                        <li>Geospatial data & GIS analysis <span class="softPrcnt">(80%)</span>
-                            <div class="skillBar"><div class="skillLevel" style="width: 80%;"></div></div></li>
-                        <li>Data mining & feature engineering <span class="softPrcnt">(85%)</span>
-                            <div class="skillBar"><div class="skillLevel" style="width: 85%;"></div></div></li>
-                        <li>Experiment tracking (MLflow) <span class="softPrcnt">(85%)</span>
-                            <div class="skillBar"><div class="skillLevel" style="width: 85%;"></div></div></li>
-                        <li>Business intelligence & dashboards <span class="softPrcnt">(80%)</span>
-                            <div class="skillBar"><div class="skillLevel" style="width: 80%;"></div></div></li>
-                    </ul>
+            <h1 class="sectionTitle reveal" data-i18n="sk.title">Skills</h1>
+            <p class="sectionIntro reveal" data-i18n="sk.intro">Tools I use, and how I work.</p>
+
+            <div class="toolbox reveal">
+                <div class="tool-group">
+                    <h3 data-i18n="g.data">Data, ML &amp; analytics</h3>
+                    <div class="chips">
+                        <span>SQL</span><span>Python</span><span>Scikit-learn</span><span>TensorFlow</span><span>LightGBM</span><span>XGBoost</span><span>Pandas</span><span>Matplotlib</span><span>MLflow</span><span>React Charts</span><span>Talend</span><span>Power BI</span>
+                    </div>
+                </div>
+                <div class="tool-group">
+                    <h3 data-i18n="g.db">Databases &amp; infrastructure</h3>
+                    <div class="chips">
+                        <span>Oracle</span><span>MySQL</span><span>PostgreSQL</span><span>MongoDB</span><span>Cassandra</span><span>Kafka</span><span>Docker</span><span>Kubernetes</span><span>Nginx</span><span>Git</span><span>ArcGIS</span>
+                    </div>
                 </div>
 
-                <div class="competenceList">
-                    <div class="competenceTitre">Engineering & Tools</div>
-                    <ul>
-                        <li>Python <span class="softPrcnt">(95%)</span>
-                            <div class="skillBar"><div class="skillLevel cyan" style="width: 95%;"></div></div></li>
-                        <li>Docker & Kubernetes <span class="softPrcnt">(85%)</span>
-                            <div class="skillBar"><div class="skillLevel cyan" style="width: 85%;"></div></div></li>
-                        <li>FastAPI & Django <span class="softPrcnt">(90%)</span>
-                            <div class="skillBar"><div class="skillLevel cyan" style="width: 90%;"></div></div></li>
-                        <li>React.js & Node.js <span class="softPrcnt">(85%)</span>
-                            <div class="skillBar"><div class="skillLevel cyan" style="width: 85%;"></div></div></li>
-                        <li>MongoDB & Cassandra <span class="softPrcnt">(90%)</span>
-                            <div class="skillBar"><div class="skillLevel cyan" style="width: 90%;"></div></div></li>
-                        <li>PostgreSQL & MySQL / Oracle <span class="softPrcnt">(90%)</span>
-                            <div class="skillBar"><div class="skillLevel cyan" style="width: 90%;"></div></div></li>
-                        <li>Pandas / NumPy <span class="softPrcnt">(90%)</span>
-                            <div class="skillBar"><div class="skillLevel cyan" style="width: 90%;"></div></div></li>
-                        <li>Cybersecurity fundamentals <span class="softPrcnt">(60%)</span>
-                            <div class="skillBar"><div class="skillLevel cyan" style="width: 60%;"></div></div></li>
-                    </ul>
+                <div class="tool-group">
+                    <h3 data-i18n="g.back">Backend &amp; mobile</h3>
+                    <div class="chips">
+                        <span>Django</span><span>FastAPI</span><span>Node.js / Express</span><span>Flask</span><span>React</span><span>Flutter</span><span>Java</span>
+                    </div>
                 </div>
+
+                <div class="tool-group">
+                    <h3 data-i18n="g.genai">Generative AI</h3>
+                    <div class="chips">
+                        <span>Prompt Engineering</span><span>LLM Integration</span>
+                    </div>
+                </div>
+
+                <div class="tool-group wide">
+                    <h3 data-i18n="g.concepts">Concepts</h3>
+                    <div class="chips outline">
+                        <span data-i18n="c1">Data warehousing</span><span data-i18n="c2">Data modeling</span><span data-i18n="c3">Batch &amp; real-time pipelines</span><span data-i18n="c4">SQL &amp; NoSQL architecture</span><span data-i18n="c5">Geospatial data</span><span data-i18n="c6">Ensemble methods &amp; gradient boosting</span><span data-i18n="c7">Feature engineering</span><span data-i18n="c8">Model versioning &amp; deployment</span><span data-i18n="c9">Cloud (IaaS, PaaS, SaaS)</span><span data-i18n="c10">REST APIs</span><span>Extreme Programming</span><span data-i18n="c12">Project management</span>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="subTitle reveal" data-i18n="soft.title">Soft skills</h2>
+            <div class="soft-grid">
+                <div class="soft-card reveal"><i class="fas fa-comments"></i><h3 data-i18n="s1.t">Communication</h3><p data-i18n="s1.d">I explain technical topics to business audiences.</p></div>
+                <div class="soft-card reveal"><i class="fas fa-puzzle-piece"></i><h3 data-i18n="s2.t">Problem solving</h3><p data-i18n="s2.d">A methodical approach to blockers and complex systems.</p></div>
+                <div class="soft-card reveal"><i class="fas fa-microscope"></i><h3 data-i18n="s3.t">Analytical thinking</h3><p data-i18n="s3.d">I check assumptions against the data before building on them.</p></div>
+                <div class="soft-card reveal"><i class="fas fa-users"></i><h3 data-i18n="s4.t">Teamwork</h3><p data-i18n="s4.d">Worked with cross-functional teams in internships and university projects.</p></div>
+                <div class="soft-card reveal"><i class="fas fa-shuffle"></i><h3 data-i18n="s5.t">Adaptability</h3><p data-i18n="s5.d">I switch tools, stack or project context quickly.</p></div>
+                <div class="soft-card reveal"><i class="fas fa-flag-checkered"></i><h3 data-i18n="s6.t">Ownership</h3><p data-i18n="s6.d">I take projects from planning to deployment.</p></div>
+                <div class="soft-card reveal"><i class="fas fa-seedling"></i><h3 data-i18n="s7.t">Self-learning</h3><p data-i18n="s7.d">Continuous learning, backed by recent certifications.</p></div>
+                <div class="soft-card reveal"><i class="fas fa-list-check"></i><h3 data-i18n="s8.t">Project management</h3><p data-i18n="s8.d">Planning, iterative reviews and delivery.</p></div>
+            </div>
+
+            <h2 class="subTitle reveal" data-i18n="lang.title">Languages</h2>
+            <div class="lang-row reveal">
+                <div class="lang"><strong data-i18n="l1">Arabic</strong><span class="dots" data-level="5"></span><em data-i18n="l1.lv">Native</em></div>
+                <div class="lang"><strong data-i18n="l2">English</strong><span class="dots" data-level="4"></span><em data-i18n="l2.lv">Fluent</em></div>
+                <div class="lang"><strong data-i18n="l3">French</strong><span class="dots" data-level="3"></span><em data-i18n="l3.lv">Intermediate+</em></div>
             </div>
         </section>
 
-        <section id="langues" class="section">
-            <h1 class="sectionTitle">Languages <span class="tag">// 06</span></h1>
-            <div class="languagesContainer">
-                <div class="languageCard" data-percent="95" data-color="#d9a441">
-                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Flag_of_Saudi_Arabia.svg" alt="Arabic Flag" class="flag">
-                    <h2 class="language-name">Arabic</h2>
-                    <div class="progress-circle">
-                        <svg viewBox="0 0 120 120"><circle class="progress-bg" cx="60" cy="60" r="54"></circle><circle class="progress-fill" cx="60" cy="60" r="54"></circle></svg>
-                        <div class="progress-percentage">95%</div>
-                    </div>
-                    <span class="level-badge native">Native</span>
-                </div>
+        <!-- ============ EDUCATION ============ -->
+        <section id="formation" class="section">
+            <h1 class="sectionTitle reveal" data-i18n="edu.title">Education &amp; certifications</h1>
+            <p class="sectionIntro reveal" data-i18n="edu.intro">Both degrees from USTHB, with two internships along the way.</p>
 
-                <div class="languageCard" data-percent="90" data-color="#4fd1c5">
-                    <img src="https://upload.wikimedia.org/wikipedia/en/a/a4/Flag_of_the_United_States.svg" alt="English Flag" class="flag">
-                    <h2 class="language-name">English</h2>
-                    <div class="progress-circle">
-                        <svg viewBox="0 0 120 120"><circle class="progress-bg" cx="60" cy="60" r="54"></circle><circle class="progress-fill" cx="60" cy="60" r="54"></circle></svg>
-                        <div class="progress-percentage">90%</div>
-                    </div>
-                    <span class="level-badge fluent">Fluent</span>
-                </div>
+            <ol class="timeline">
+                <li class="reveal">
+                    <span class="tl-date">2024 – 2026</span>
+                    <h3><span data-i18n="edu.msc">M.Sc. Big Data Analytics</span> <em class="badge" data-i18n="edu.honors">With honors</em></h3>
+                    <p data-i18n="edu.msc.sub">USTHB · Final-year internship: Bank Al Salam (MLOps platform)</p>
+                </li>
+                <li class="reveal">
+                    <span class="tl-date">2020 – 2024</span>
+                    <h3 data-i18n="edu.bsc">B.Sc. Information Systems &amp; Software Engineering (ISIL)</h3>
+                    <p data-i18n="edu.bsc.sub">USTHB · Final-year internship: SPA Sonelgaz-Engineering</p>
+                </li>
+            </ol>
 
-                <div class="languageCard" data-percent="80" data-color="#8b94a3">
-                    <img src="https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg" alt="French Flag" class="flag">
-                    <h2 class="language-name">French</h2>
-                    <div class="progress-circle">
-                        <svg viewBox="0 0 120 120"><circle class="progress-bg" cx="60" cy="60" r="54"></circle><circle class="progress-fill" cx="60" cy="60" r="54"></circle></svg>
-                        <div class="progress-percentage">80%</div>
-                    </div>
-                    <span class="level-badge intermediate">Intermediate+</span>
+            <h2 class="subTitle reveal" data-i18n="cert.title">Certifications</h2>
+            <div class="certs">
+                <div class="cert reveal">
+                    <span class="issuer ibm">IBM · 2026</span>
+                    <h3>Enterprise Data Science in Practice</h3>
+                    <p data-i18n="cert1.d">Deploying data science projects at enterprise scale.</p>
+                    <a href="https://www.credly.com/users/amimer-abderrahmane" target="_blank" rel="noopener" class="verify-link"><span data-i18n="cert.verify">Verify on Credly</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="cert reveal">
+                    <span class="issuer ibm">IBM · 2026</span>
+                    <h3>Cloud Computing Fundamentals</h3>
+                    <p data-i18n="cert2.d">Core cloud concepts: IaaS, PaaS, SaaS.</p>
+                    <a href="https://www.credly.com/users/amimer-abderrahmane" target="_blank" rel="noopener" class="verify-link"><span data-i18n="cert.verify">Verify on Credly</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="cert reveal">
+                    <span class="issuer ibm">IBM · 2026</span>
+                    <h3>Data Fundamentals</h3>
+                    <p data-i18n="cert3.d">Basics of data management and analysis.</p>
+                    <a href="https://www.credly.com/users/amimer-abderrahmane" target="_blank" rel="noopener" class="verify-link"><span data-i18n="cert.verify">Verify on Credly</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                </div>
+                <div class="cert reveal">
+                    <span class="issuer nvidia">NVIDIA · 2025</span>
+                    <h3>Accelerating End-to-End Data Science Workflows</h3>
+                </div>
+                <div class="cert reveal">
+                    <span class="issuer nvidia">NVIDIA · 2025</span>
+                    <h3>Building LLM Applications With Prompt Engineering</h3>
+                </div>
+                <div class="cert reveal">
+                    <span class="issuer">Anthropic · 2026</span>
+                    <h3>AI Fluency for Small Businesses</h3>
+                </div>
+                <div class="cert reveal">
+                    <span class="issuer">USTHB · 2022</span>
+                    <h3 data-i18n="cert7.t">Cyber Security Operations</h3>
+                    <p data-i18n="cert7.d">Training led by Dr. A. Bachir Bouiadjra.</p>
                 </div>
             </div>
         </section>
-
     </main>
 
     <footer>
@@ -502,21 +451,13 @@
                         <span class="name">Amimer Abderrahmane Mohamed</span>
                     </div>
                     <div class="social_media">
-                        <a href="https://www.linkedin.com/in/amimer-abderrahmane-9bb196383/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                        <a href="https://wa.me/213559630016" target="_blank"><i class="fab fa-whatsapp"></i></a>
-                        <a href="https://www.instagram.com/abdou1am1/" target="_blank"><i class="fab fa-instagram"></i></a>
-                        <a href="https://github.com/Amimer12" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/amimer-abderrahmane-9bb196383/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Amimer12" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/213559630016" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/abdou1am1/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                     </div>
                 </div>
-                <div class="service_area">
-                    <ul class="service_header">
-                        <li class="service_name">Focus areas</li>
-                        <li><a href="#interet">MLOps & deployment</a></li>
-                        <li><a href="#interet">Real-time data pipelines</a></li>
-                        <li><a href="#interet">Geospatial databases</a></li>
-                        <li><a href="#interet">Machine learning</a></li>
-                    </ul>
-                </div>
+                <a href="assets/Amimer_Abderrahmane_CV_EN.pdf" download class="cta-button ghost cv-link"><i class="fas fa-download"></i> <span data-i18n="cv.download">Download CV</span></a>
             </div>
             <hr>
             <div class="footer_bottom">
