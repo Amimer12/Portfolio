@@ -4,12 +4,12 @@
    =========================================================== */
 const FR = {
   "meta.title": "Amimer Abderrahmane — Data Science, MLOps & Analyse de données",
-  "meta.desc": "Diplômé d'un Master en Big Data Analytics. Machine learning, analyse de données, data engineering et MLOps.",
+  "meta.desc": "Diplômé d'un Master en Big Data Analytics. Machine learning, analyse de données, ETL et data engineering, MLOps.",
 
   "nav.about": "Profil", "nav.domains": "Domaines", "nav.projects": "Projets", "nav.skills": "Skills", "nav.edu": "Parcours",
 
   "hero.eyebrow": "Alger, DZ · Disponible immédiatement · Ouvert au remote",
-  "hero.desc": "Master en Big Data Analytics (USTHB, bonne mention). Je conçois des pipelines de données, des modèles de ML et les applications qui les exploitent.",
+  "hero.desc": "Master en Big Data Analytics (USTHB, bonne mention). Je conçois des pipelines ETL et de données, des modèles de ML et les applications qui les exploitent.",
   "hero.cta": "Voir mes projets",
   "cv.download": "Télécharger mon CV",
   "stat.intern": "stages en entreprise<br>banque &amp; énergie",
@@ -20,7 +20,7 @@ const FR = {
 
   "about.title": "À propos",
   "about.p1": "Titulaire d'un <span class=\"hl\">Master en Big Data Analytics</span>, j'ai débuté comme <span class=\"hl-cyan\">développeur web et mobile</span> freelance (Django, Flutter). Ce parcours façonne ma manière de faire de la donnée : ce qui m'importe, c'est ce qui se passe après le notebook, au déploiement et face aux vrais utilisateurs.",
-  "about.p2": "Je recherche un poste de <span class=\"hl\">Data Scientist</span>, d'<span class=\"hl\">Ingénieur MLOps</span> ou de <span class=\"hl\">Data Analyst</span>.",
+  "about.p2": "Je recherche un poste de <span class=\"hl\">Data Scientist</span>, d'<span class=\"hl\">Ingénieur MLOps</span> ou de <span class=\"hl\">Data Analyst</span>. J'aime piloter un projet de la planification jusqu'au déploiement.",
   "about.avail": "Disponible immédiatement",
   "about.loc": "Alger · remote possible",
 
@@ -29,13 +29,13 @@ const FR = {
   "d.ml": "Machine Learning",
   "d.da": "Analyse de données &amp; BI",
   "d.ds": "Data Science",
-  "d.de": "Data Engineering",
+  "d.de": "Data Engineering &amp; ETL",
   "d.mlops": "MLOps",
   "d.genai": "IA générative",
   "ml.desc": "Modèles prédictifs sur données tabulaires : méthodes d'ensemble, gradient boosting et évaluation rigoureuse.",
   "da.desc": "Analyse exploratoire, feature engineering et tableaux de bord lisibles par les équipes techniques comme métier.",
   "ds.desc": "De la question métier aux données explorées, puis au modèle entraîné et à des résultats exploitables.",
-  "de.desc": "Conception SQL et NoSQL, entrepôts de données, pipelines batch et temps réel.",
+  "de.desc": "Pipelines ETL, conception SQL et NoSQL, entrepôts de données, traitement batch et temps réel.",
   "mlops.desc": "Entraînement, test, versioning et déploiement automatisés, du prototype à l'API servie.",
   "genai.desc": "Prompt engineering et intégration de LLM dans les applications.",
   "also.label": "Aussi",
@@ -45,10 +45,10 @@ const FR = {
   "also.cyber": "Cybersécurité <em>(en apprentissage)</em>",
 
   "proj.title": "Projets",
-  "proj.intro": "Deux stages, un produit freelance, deux projets académiques data.",
+  "proj.intro": "Deux stages, un produit freelance, trois projets académiques data.",
   "f.all": "Tous", "f.ml": "ML &amp; MLOps", "f.data": "Data engineering", "f.an": "Analytique &amp; BI", "f.app": "Web &amp; mobile",
   "tag.intern": "Stage", "tag.webmobile": "Web &amp; mobile", "tag.freelance": "Freelance", "tag.analytics": "Analytique",
-  "tag.academic": "Académique", "tag.streaming": "Streaming", "tag.geo": "Géospatial",
+  "tag.academic": "Académique", "tag.etlbi": "ETL &amp; BI", "tag.streaming": "Streaming", "tag.geo": "Géospatial",
   "repo.view": "Voir le dépôt", "repo.private": "Dépôt privé",
 
   "p1.title": "Plateforme MLOps de bout en bout pour la prédiction budgétaire bancaire",
@@ -77,6 +77,15 @@ const FR = {
   "p3.b5": "<strong>Sécurité :</strong> accès par rôle avec Row Level Security. Les prix sont figés au moment de la vente, l'historique reste donc exact.",
   "p3.b6": "Graphiques dans l'application (courbe de CA, top produits, camembert par catégorie) et tableau de bord Power BI.",
 
+  "p6.soc": "Module Business Intelligence",
+  "p6.title": "ETL et tableau de bord BI sur Northwind : SQL Server, Access &amp; Power BI",
+  "p6.sum": "Données SQL Server et Access fusionnées dans un entrepôt en étoile avec Power Query, et un tableau de bord interactif sur trois pages.",
+  "p6.b1": "<strong>ETL dans Power Query :</strong> extraction depuis SQL Server et Access (exporté en CSV), nettoyage, fusion et chargement dans les dimensions et la table de fait, chaque ligne étant étiquetée avec son système source.",
+  "p6.b2": "<strong>Schéma en étoile :</strong> dimensions Employé, Client et Temps autour d'une table de fait des commandes (4 005 lignes) qui compte les commandes livrées et non livrées.",
+  "p6.b3": "<strong>Calendrier généré :</strong> un script Power Query (M) construit chaque mois entre la plus ancienne et la plus récente commande, pour que les trous dans les données apparaissent aussi sur les graphiques temporels.",
+  "p6.b4": "<strong>Tableau de bord interactif :</strong> trois pages, une par dimension, avec taux de livraison, top clients, cartes des villes et filtrage croisé entre les graphiques.",
+  "p6.b5": "<strong>Analyse Python :</strong> Pandas et Matplotlib pour des graphiques plus poussés (top employés, taux de livraison par année, moyenne mobile sur 3 mois), plus des nuages de points et boîtes à moustaches intégrés dans Power BI.",
+
   "p4.title": "Pipeline temps réel de taxis : Kafka, MongoDB &amp; Cassandra",
   "p4.sum": "Un flux de taxis new-yorkais, deux bases NoSQL distribuées, comparées côte à côte.",
   "p4.b1": "Brokers Kafka avec un producteur rejouant les trajets de taxis de New York.",
@@ -101,6 +110,7 @@ const FR = {
   "c4": "Architecture SQL &amp; NoSQL", "c5": "Données géospatiales", "c6": "Méthodes d'ensemble &amp; gradient boosting",
   "c7": "Feature engineering", "c8": "Versioning &amp; déploiement de modèles", "c9": "Cloud (IaaS, PaaS, SaaS)",
   "c10": "APIs REST", "c12": "Gestion de projet",
+  "c13": "ETL (extraction, transformation, chargement)", "c14": "Conception en schéma en étoile",
 
   "soft.title": "Soft skills",
   "s1.t": "Communication", "s1.d": "Je vulgarise les sujets techniques pour des audiences métier.",
