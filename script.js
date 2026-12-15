@@ -45,7 +45,7 @@ const FR = {
   "also.cyber": "Cybersécurité <em>(en apprentissage)</em>",
 
   "proj.title": "Projets",
-  "proj.intro": "Deux stages, un produit freelance, trois projets académiques data.",
+  "proj.intro": "Deux stages, produits freelance, projets académiques data.",
   "f.all": "Tous", "f.ml": "ML &amp; MLOps", "f.data": "Data engineering", "f.an": "Analytique &amp; BI", "f.app": "Web &amp; mobile",
   "tag.intern": "Stage", "tag.webmobile": "Web &amp; mobile", "tag.freelance": "Freelance", "tag.analytics": "Analytique",
   "tag.academic": "Académique", "tag.etlbi": "ETL &amp; BI", "tag.streaming": "Streaming", "tag.geo": "Géospatial",
